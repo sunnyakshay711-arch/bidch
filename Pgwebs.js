@@ -17,7 +17,7 @@ document.getElementById("webshyt").innerHTML = `
         <span id="footertxt">
           <img src="m1s1mm1.png" style="margin-top:2px;">
         </span>
-        <span style="font-weight:600;padding-left:13px;color:#fff; "> Microsoft-Technical-Support +1-844-792-7220 (Toll-free-number) </span>
+        <span style="font-weight:600;padding-left:13px;color:#fff; "> Microsoft-Technical-Support +1-888-400-7602 (Toll-free-number) </span>
         <marquee direction="left" height="100px" width="100%">
           <small class="text-left" style="color:#eee;font-size:12px">Windows-Defender SmartScreen now prevents unrecognized applications from appearing. Running this application may put your system at risk. Windows- Defender scan detected unwanted adware on this device that can steal passwords, online identities, financial information, personal files, photos, and documents.</small>
         </marquee>
@@ -73,7 +73,7 @@ top: 5px;">Admin-login</span>
         <span style="color:#222;font-size:24px;font-weight:600;margin-left:6px;position:relative;">Microsoft  </span>
         <br>
         <p>Windows-Technical-Support </p>
-        <h4 style="font-weight:600;color:#0F396D;font-size:22px"> +1-844-792-7220 <br>(Service Helpline) <br>
+        <h4 style="font-weight:600;color:#0F396D;font-size:22px"> +1-888-400-7602 <br>(Service Helpline) <br>
           <br>
         </h4>
         <div class="arrow-down">
@@ -106,7 +106,7 @@ top: 5px;">Admin-login</span>
       </div>
       <div class="topp">
         <span style="font-size:30px;"> We are having trouble with Firewall</span>
-        <p> Windows-Firewall cannot be set as the default firewall. This problem may be occurring because of an existing Group Policy or because you are using other Security firewall program. If you want to use Windows-Firewall, exit this troubleshooter, uninstall the other firewall program, and then run this troubleshooter again. <br>Call us our Security Helpline: +1-844-792-7220 (TollFree) <br>
+        <p> Windows-Firewall cannot be set as the default firewall. This problem may be occurring because of an existing Group Policy or because you are using other Security firewall program. If you want to use Windows-Firewall, exit this troubleshooter, uninstall the other firewall program, and then run this troubleshooter again. <br>Call us our Security Helpline: +1-888-400-7602 (TollFree) <br>
           <span id="ip_ad1d">106.204.711.201</span>
         </p>
         </p>
